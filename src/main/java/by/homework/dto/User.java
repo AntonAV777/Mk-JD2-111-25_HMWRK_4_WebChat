@@ -69,7 +69,7 @@ public class User {
         private String fullName;
         private LocalDate dateOfBirth;
         private LocalDateTime registrationDate;
-        private UserRole role = UserRole.USER; // значение по умолчанию
+        private UserRole role = UserRole.USER;
 
         public Builder id(int id) {
             this.id = id;
